@@ -1,5 +1,3 @@
-# ```
-
 # \# Comparación de Soluciones Analíticas y Numéricas
 
 # 
@@ -57,6 +55,3 @@
 # pip install numpy matplotlib
 
 # python solucion.py
-
-# ```
-
